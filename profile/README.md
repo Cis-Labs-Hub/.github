@@ -3,7 +3,7 @@
 **Small, fast open models that drop into the tools you already use.**
 
 We build compact, task-specific models for production pipelines: prompt and context
-compression, document chunking, routing and filtering. Weights are on
+compression, speech alignment, routing and filtering. Weights are on
 [Hugging Face](https://huggingface.co/Cis-Labs); the data recipes, training code and eval
 harnesses behind them are here.
 
@@ -14,6 +14,7 @@ documented data sources · head-to-head benchmarks against incumbents · full re
 
 | Repo | What | Status |
 |---|---|---|
+| [forced-aligner](https://github.com/Cis-Labs-Hub/forced-aligner) | Apache-2.0 multilingual forced alignment for ctc-forced-aligner and WhisperX ([model](https://huggingface.co/Cis-Labs/omniasr-ctc-300m-forced-aligner)) | v0.1 released |
 | [prompt-compressor](https://github.com/Cis-Labs-Hub/prompt-compressor) | Multilingual LLMLingua-2-compatible prompt compressor: data distillation, training, LongBench + multilingual RAG evals | v1 in training |
 
 Issues and PRs welcome.
