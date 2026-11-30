@@ -20,6 +20,7 @@ reproduced and extended.
 | Repository | Area | Contents |
 |---|---|---|
 | [forced-aligner](https://github.com/Cis-Labs-Hub/forced-aligner) | Speech | Conversion, vocabulary fix and evaluation of [omniasr-ctc-300m-forced-aligner](https://huggingface.co/Cis-Labs/omniasr-ctc-300m-forced-aligner): LibriSpeech and DoReCo 2.0 benchmarks, a standalone aligner, the [in-browser demo](https://huggingface.co/spaces/Cis-Labs/forced-aligner) |
+| [financial-sentiment](https://github.com/Cis-Labs-Hub/financial-sentiment) | Language understanding | Data pipeline, two-teacher LLM labelling and evaluation of the Apache-2.0 [financial sentiment model](https://huggingface.co/Cis-Labs/financial-sentiment-bert-base-uncased) (ProsusAI/finbert interface) and its [training labels](https://huggingface.co/datasets/Cis-Labs/financial-sentiment-labels) |
 | [prompt-compressor](https://github.com/Cis-Labs-Hub/prompt-compressor) | Efficient LLM systems | Data distillation, training and LongBench / multilingual RAG evaluation of the [XLM-R-large](https://huggingface.co/Cis-Labs/prompt-compressor-xlm-roberta-large) and [mBERT](https://huggingface.co/Cis-Labs/prompt-compressor-bert-base-multilingual-cased) compressors and their [dataset](https://huggingface.co/datasets/Cis-Labs/prompt-compression-labels-multilingual) |
 
 ### How we work
