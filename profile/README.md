@@ -20,6 +20,7 @@ reproduced and extended.
 | Repository | Area | Contents |
 |---|---|---|
 | [forced-aligner](https://github.com/Cis-Labs-Hub/forced-aligner) | Speech | Conversion, vocabulary fix and evaluation of [omniasr-ctc-300m-forced-aligner](https://huggingface.co/Cis-Labs/omniasr-ctc-300m-forced-aligner): LibriSpeech and DoReCo 2.0 benchmarks, a standalone aligner, the [in-browser demo](https://huggingface.co/spaces/Cis-Labs/forced-aligner) |
+| [age-gender](https://github.com/Cis-Labs-Hub/age-gender) | Speech | Data pipeline (Common Voice 27.0 in six languages, VCTK, speechocean762, LibriTTS-R), training and held-out evaluation of [wav2vec2-large-robust-24-age-gender](https://huggingface.co/Cis-Labs/wav2vec2-large-robust-24-age-gender) |
 | [prompt-compressor](https://github.com/Cis-Labs-Hub/prompt-compressor) | Efficient LLM systems | Data distillation, training and LongBench / multilingual RAG evaluation of the [XLM-R-large](https://huggingface.co/Cis-Labs/prompt-compressor-xlm-roberta-large) and [mBERT](https://huggingface.co/Cis-Labs/prompt-compressor-bert-base-multilingual-cased) compressors and their [dataset](https://huggingface.co/datasets/Cis-Labs/prompt-compression-labels-multilingual) |
 
 ### How we work
