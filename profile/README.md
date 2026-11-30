@@ -1,4 +1,4 @@
-![Cis Labs: open models for speech and text, built for every language](banner.png)
+![Cis Labs: open models for speech and text, built for every language](https://raw.githubusercontent.com/Cis-Labs-Hub/.github/main/profile/banner.png)
 
 **Cis Labs is an independent AI research lab building open models for speech and text, for every language.**
 
